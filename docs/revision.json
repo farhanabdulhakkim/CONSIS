@@ -1,36 +1,24 @@
 {
   "today": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "week_number": 8,
-    "day_in_week": 3,
+    "day_in_week": 4,
     "cycle_number": 2,
     "primary": "DP Patterns",
     "subsidiary": "Memoization & Table Transitions",
-    "focus": "subsidiary_deep_dive",
+    "focus": "connection_bridge",
     "headline_takeaway": "(offline fallback) Review DP Patterns vs Memoization & Table Transitions manually today.",
     "diagram_hint": "two labeled boxes with a dashed connecting line",
     "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
   },
-  "streak": 108,
-  "best_streak": 108,
+  "streak": 109,
+  "best_streak": 109,
   "roadmap_position": {
     "week_number": 8,
-    "day_in_week": 3,
+    "day_in_week": 4,
     "cycle_number": 2
   },
   "history": [
-    {
-      "date": "2026-11-18",
-      "week_number": 6,
-      "day_in_week": 4,
-      "cycle_number": 2,
-      "primary": "DFS",
-      "subsidiary": "Backtracking",
-      "focus": "connection_bridge",
-      "headline_takeaway": "(offline fallback) Review DFS vs Backtracking manually today.",
-      "diagram_hint": "two labeled boxes with a dashed connecting line",
-      "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
     {
       "date": "2026-11-19",
       "week_number": 6,
@@ -183,6 +171,18 @@
       "primary": "DP Patterns",
       "subsidiary": "Memoization & Table Transitions",
       "focus": "subsidiary_deep_dive",
+      "headline_takeaway": "(offline fallback) Review DP Patterns vs Memoization & Table Transitions manually today.",
+      "diagram_hint": "two labeled boxes with a dashed connecting line",
+      "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "date": "2026-12-02",
+      "week_number": 8,
+      "day_in_week": 4,
+      "cycle_number": 2,
+      "primary": "DP Patterns",
+      "subsidiary": "Memoization & Table Transitions",
+      "focus": "connection_bridge",
       "headline_takeaway": "(offline fallback) Review DP Patterns vs Memoization & Table Transitions manually today.",
       "diagram_hint": "two labeled boxes with a dashed connecting line",
       "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
