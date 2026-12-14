@@ -1,38 +1,26 @@
 {
-  "cycle_day_index": 119,
-  "streak": 119,
-  "best_streak": 119,
-  "last_run_date": "2026-12-13",
+  "cycle_day_index": 120,
+  "streak": 120,
+  "best_streak": 120,
+  "last_run_date": "2026-12-14",
   "roadmap_position": {
-    "week_number": 1,
-    "day_in_week": 7,
+    "week_number": 2,
+    "day_in_week": 1,
     "cycle_number": 3
   },
   "today": {
-    "date": "2026-12-13",
-    "week_number": 1,
-    "day_in_week": 7,
+    "date": "2026-12-14",
+    "week_number": 2,
+    "day_in_week": 1,
     "cycle_number": 3,
-    "primary": "Sliding Window",
-    "subsidiary": "Two Pointers",
-    "focus": "next_week_preview",
-    "headline_takeaway": "(offline fallback) Review Sliding Window vs Two Pointers manually today.",
+    "primary": "Prefix Sum",
+    "subsidiary": "Hash Map",
+    "focus": "anchor_deep_dive",
+    "headline_takeaway": "(offline fallback) Review Prefix Sum vs Hash Map manually today.",
     "diagram_hint": "two labeled boxes with a dashed connecting line",
     "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
   },
   "history": [
-    {
-      "date": "2026-10-18",
-      "week_number": 2,
-      "day_in_week": 1,
-      "cycle_number": 2,
-      "primary": "Prefix Sum",
-      "subsidiary": "Hash Map",
-      "focus": "anchor_deep_dive",
-      "headline_takeaway": "(offline fallback) Review Prefix Sum vs Hash Map manually today.",
-      "diagram_hint": "two labeled boxes with a dashed connecting line",
-      "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
     {
       "date": "2026-10-19",
       "week_number": 2,
@@ -690,6 +678,18 @@
       "subsidiary": "Two Pointers",
       "focus": "next_week_preview",
       "headline_takeaway": "(offline fallback) Review Sliding Window vs Two Pointers manually today.",
+      "diagram_hint": "two labeled boxes with a dashed connecting line",
+      "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "date": "2026-12-14",
+      "week_number": 2,
+      "day_in_week": 1,
+      "cycle_number": 3,
+      "primary": "Prefix Sum",
+      "subsidiary": "Hash Map",
+      "focus": "anchor_deep_dive",
+      "headline_takeaway": "(offline fallback) Review Prefix Sum vs Hash Map manually today.",
       "diagram_hint": "two labeled boxes with a dashed connecting line",
       "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
     }
