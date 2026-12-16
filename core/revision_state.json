@@ -1,38 +1,26 @@
 {
-  "cycle_day_index": 121,
-  "streak": 121,
-  "best_streak": 121,
-  "last_run_date": "2026-12-15",
+  "cycle_day_index": 122,
+  "streak": 122,
+  "best_streak": 122,
+  "last_run_date": "2026-12-16",
   "roadmap_position": {
     "week_number": 2,
-    "day_in_week": 2,
+    "day_in_week": 3,
     "cycle_number": 3
   },
   "today": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "week_number": 2,
-    "day_in_week": 2,
+    "day_in_week": 3,
     "cycle_number": 3,
     "primary": "Prefix Sum",
     "subsidiary": "Hash Map",
-    "focus": "anchor_drill",
+    "focus": "subsidiary_deep_dive",
     "headline_takeaway": "(offline fallback) Review Prefix Sum vs Hash Map manually today.",
     "diagram_hint": "two labeled boxes with a dashed connecting line",
     "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
   },
   "history": [
-    {
-      "date": "2026-10-20",
-      "week_number": 2,
-      "day_in_week": 3,
-      "cycle_number": 2,
-      "primary": "Prefix Sum",
-      "subsidiary": "Hash Map",
-      "focus": "subsidiary_deep_dive",
-      "headline_takeaway": "(offline fallback) Review Prefix Sum vs Hash Map manually today.",
-      "diagram_hint": "two labeled boxes with a dashed connecting line",
-      "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
-    },
     {
       "date": "2026-10-21",
       "week_number": 2,
@@ -689,6 +677,18 @@
       "primary": "Prefix Sum",
       "subsidiary": "Hash Map",
       "focus": "anchor_drill",
+      "headline_takeaway": "(offline fallback) Review Prefix Sum vs Hash Map manually today.",
+      "diagram_hint": "two labeled boxes with a dashed connecting line",
+      "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
+    },
+    {
+      "date": "2026-12-16",
+      "week_number": 2,
+      "day_in_week": 3,
+      "cycle_number": 3,
+      "primary": "Prefix Sum",
+      "subsidiary": "Hash Map",
+      "focus": "subsidiary_deep_dive",
       "headline_takeaway": "(offline fallback) Review Prefix Sum vs Hash Map manually today.",
       "diagram_hint": "two labeled boxes with a dashed connecting line",
       "_error": "Groq revision call failed after retries: Error code: 404 - {'error': {'message': 'The model `llama-3.1-8b-instant` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}"
